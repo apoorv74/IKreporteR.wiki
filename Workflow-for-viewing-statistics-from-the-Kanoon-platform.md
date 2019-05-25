@@ -14,4 +14,4 @@ _The ID should be valid_ - After the user enters an ID, a check is done to make 
  1. It should be present on the IndianKanoon platform
  2. It should be associated with a Central Act/Section. This workflow will not work for individual judgements or any other artifact on the IndianKanoon platform
 
-Please refer to this page, from the Wiki, to get directions on How to get an Act/Section ID from the IndianKanoon platform
+Please refer to [this page](https://github.com/apoorv74/IKreporteR/wiki/How-to-get-an-ID-from-the-IndianKanoon-platform), from the Wiki, to get directions on How to get an Act/Section ID from the IndianKanoon platform
