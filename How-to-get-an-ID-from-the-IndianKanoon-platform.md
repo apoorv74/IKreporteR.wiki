@@ -1,5 +1,3 @@
-## How to get an ID from the [IndianKanoon platform](https://indiankanoon.org/)
-
 1. Visit the [IndianKanoon platform](https://indiankanoon.org/)
 2. Enter the name of the act/ section you want to explore. For Eg: **Section 4 in the Dowry Prohibition Act, 1961**
 3. Click on Search
