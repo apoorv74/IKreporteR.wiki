@@ -1,3 +1,5 @@
+## The Kanoon Platform
+
 **Objective**: To view the total count of cases as per Central Acts and Sections by aggregating data from [IndianKanoon](https://indiankanoon.org/)
 
 **Motivation**:  It all started when we wanted to view the trends for cases listed under a particular act/section. IndianKanoon is a great resource to conduct quick research and it gives you advanced search capabilities to view judgements across geographies, but we wanted a quicker way to get aggregated numbers across all courts. This platform helps the user see these patterns across years and lets them export results in a convenient machine-readable format (csv/json)
